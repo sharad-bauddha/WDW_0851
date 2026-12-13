@@ -1,0 +1,47 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 20px;
+}
+
+h3 {
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.outer-box {
+  border: 1px solid #333;
+  background-color: #efefef;
+  padding-bottom: 15px;
+}
+
+.header {
+  background-color: #cccccc;
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.header span {
+  color: red;
+}
+
+.nav-row {
+  padding-left: 5px;
+  margin-bottom: 6px;
+}
+
+.nav-row a {
+  display: inline-block;
+  text-decoration: none;
+  color: black;
+  padding: 6px 10px;
+  margin-right: 4px;
+}
+
+.top-links a {
+  background-color: #a6cbe8;
+}
+
+.bottom-links a {
+  background-color: #93d66b;
+}
