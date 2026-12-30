@@ -1,1 +1,250 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shilpam Srijanand | Indian Handicrafts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">
+    <img src="assets/shilpam-srijanand-logo.jpg" alt="Shilpam Srijanand">
+    <span>Shilpam Srijanand</span>
+  </a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <button class="cart-button" onclick="toggleCart()">
+    🛒 Cart <span id="cart-count">0</span>
+  </button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tagline">THE BEAUTY OF INDIAN HANDCRAFTS</span>
+    <h1>Every Craft Has<br>A Story To Tell.</h1>
+    <p>Discover India's beautiful handmade traditions,
+       created with love, culture and creativity.</p>
+    <a href="#shop" class="primary-btn">Explore Collection →</a>
+  </div>
+</section>
+
+<section class="intro">
+  <span>CRAFTED WITH LOVE</span>
+  <h2>Har Kriti, Ek Kahani</h2>
+  <p>Celebrating the hands, hearts and heritage
+     behind every Indian handmade creation.</p>
+</section>
+
+<section class="shop" id="shop">
+  <div class="section-heading">
+    <span>OUR COLLECTION</span>
+    <h2>Explore Handmade Treasures</h2>
+    <p>Find something unique, meaningful and beautiful.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-category="all">All</button>
+    <button class="filter" data-category="bags">Bags</button>
+    <button class="filter" data-category="jewellery">Jewellery</button>
+    <button class="filter" data-category="footwear">Footwear</button>
+    <button class="filter" data-category="decor">Home Decor</button>
+  </div>
+
+  <div class="product-grid" id="product-grid">
+
+    <article class="product" data-category="bags">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jute_Bag.JPG?width=600" alt="Handmade jute bag">
+      <div class="product-info">
+        <small>HANDMADE BAGS</small>
+        <h3>Traditional Jute Bag</h3>
+        <p>₹599</p>
+        <button onclick="addToCart(1)">Add to Cart</button>
+      </div>
+    </article>
+
+<!-- BANARASI SAREE -->
+<article class="product" data-category="sarees">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Banarasi_Silk_Saree.jpg?width=600" alt="Banarasi silk saree">
+  <div class="product-info">
+    <small>TRADITIONAL SAREES</small>
+    <h3>Banarasi Silk Saree</h3>
+    <p>₹2,499</p>
+    <button>Add to Cart</button>
+  </div>
+</article>
+
+<!-- KASHMIRI PASHMINA -->
+<article class="product" data-category="woollens">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Handwoven-kashmir-pashmina.jpg?width=600" alt="Handwoven Kashmiri Pashmina">
+  <div class="product-info">
+    <small>KASHMIRI WOOLLENS</small>
+    <h3>Handwoven Pashmina Shawl</h3>
+    <p>₹3,499</p>
+    <button>Add to Cart</button>
+  </div>
+</article>
+
+<!-- EMBROIDERED WOOLLEN SHAWL -->
+<article class="product" data-category="woollens">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Embroidered-pashmina-shawl.jpg?width=600" alt="Embroidered Pashmina Shawl">
+  <div class="product-info">
+    <small>HAND EMBROIDERY</small>
+    <h3>Embroidered Pashmina Shawl</h3>
+    <p>₹2,799</p>
+    <button>Add to Cart</button>
+  </div>
+</article>
+
+<!-- KASHMIRI WOOLLEN SHAWL -->
+<article class="product" data-category="woollens">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Embroidery_on_a_wollen_shawl_from_Kashmir_01.jpg?width=600" alt="Kashmiri embroidered woollen shawl">
+  <div class="product-info">
+    <small>WINTER COLLECTION</small>
+    <h3>Kashmiri Woollen Shawl</h3>
+    <p>₹1,899</p>
+    <button>Add to Cart</button>
+  </div>
+</article>
+
+<!-- HANDMADE DUPATTA -->
+<article class="product" data-category="clothing">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cotton_Embroidered_Dupatta.jpg?width=600" alt="Cotton embroidered dupatta">
+  <div class="product-info">
+    <small>HANDMADE TEXTILES</small>
+    <h3>Embroidered Cotton Dupatta</h3>
+    <p>₹899</p>
+    <button>Add to Cart</button>
+  </div>
+</article>
+
+<!-- HANDLOOM SAREE -->
+<article class="product" data-category="sarees">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Handmade_sarees_making.jpg?width=600" alt="Handmade saree weaving">
+  <div class="product-info">
+    <small>HANDLOOM COLLECTION</small>
+    <h3>Traditional Handloom Saree</h3>
+    <p>₹1,999</p>
+    <button>Add to Cart</button>
+  </div>
+</article>
+
+    <article class="product" data-category="jewellery">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bangles_in_Jodhpur.jpg?width=600" alt="Indian glass bangles">
+      <div class="product-info">
+        <small>TRADITIONAL JEWELLERY</small>
+        <h3>Rajasthani Glass Bangles</h3>
+        <p>₹249</p>
+        <button onclick="addToCart(2)">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product" data-category="footwear">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kolhapur_chappal.jpg?width=600" alt="Kolhapuri footwear">
+      <div class="product-info">
+        <small>INDIAN FOOTWEAR</small>
+        <h3>Kolhapuri Chappal</h3>
+        <p>₹899</p>
+        <button onclick="addToCart(3)">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product" data-category="decor">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Terracotta_flower_vase.jpg?width=600" alt="Terracotta flower vase">
+      <div class="product-info">
+        <small>HOME DECOR</small>
+        <h3>Terracotta Vase</h3>
+        <p>₹549</p>
+        <button onclick="addToCart(4)">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product" data-category="bags">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jutebeutel.jpg?width=600" alt="Handmade jute shopper">
+      <div class="product-info">
+        <small>HANDMADE BAGS</small>
+        <h3>Eco Jute Shopper</h3>
+        <p>₹449</p>
+        <button onclick="addToCart(5)">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product" data-category="footwear">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Punjabi_jutti_at_Dilli_Haat.jpg?width=600" alt="Punjabi handmade jutti">
+      <div class="product-info">
+        <small>INDIAN FOOTWEAR</small>
+        <h3>Punjabi Jutti</h3>
+        <p>₹749</p>
+        <button onclick="addToCart(6)">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product" data-category="decor">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bamboo_kotta.jpg?width=600" alt="Bamboo basket">
+      <div class="product-info">
+        <small>HOME DECOR</small>
+        <h3>Handwoven Bamboo Basket</h3>
+        <p>₹399</p>
+        <button onclick="addToCart(7)">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product" data-category="decor">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Diya_Lamp.jpg?width=600" alt="Traditional clay diya">
+      <div class="product-info">
+        <small>HOME DECOR</small>
+        <h3>Traditional Clay Diya</h3>
+        <p>₹199</p>
+        <button onclick="addToCart(8)">Add to Cart</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div>
+    <span>OUR PHILOSOPHY</span>
+    <h2>Preserving Traditions.<br>Celebrating Creativity.</h2>
+    <p>
+      Shilpam Srijanand celebrates India's artistic heritage.
+      We believe every handmade product carries the dedication
+      of its maker and the culture of its region.
+    </p>
+    <a href="#shop" class="primary-btn">Discover Our Crafts</a>
+  </div>
+</section>
+
+<section class="newsletter" id="contact">
+  <h2>Stay Connected With Our Craft World</h2>
+  <p>Discover beautiful handmade creations and new collections.</p>
+  <a href="mailto:support@example.com">Contact Our Team</a>
+</section>
+
+<footer>
+  <h2>🪷 Shilpam Srijanand</h2>
+  <p>Har Kriti, Ek Kahani</p>
+  <p>Celebrating the art of India.</p>
+  <p>© 2026 Shilpam Srijanand. All rights reserved.</p>
+</footer>
+
+<div class="cart-panel" id="cart-panel">
+  <button class="close" onclick="toggleCart()">✕</button>
+  <h2>Your Shopping Cart</h2>
+  <div id="cart-items"></div>
+  <h3 id="cart-total">Total: ₹0</h3>
+  <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
