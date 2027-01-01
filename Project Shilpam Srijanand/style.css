@@ -17,12 +17,6 @@ nav a:hover { color: var(--main); }
 
 .banner { display: block; width: 100%; height: auto; }
 
-/* Hero: change the url() below to use your own background photo */
-.hero { text-align: center; color: #fff; padding: 40px 20px 60px; border-bottom: 3px solid var(--gold); background-color: var(--dark); background-image: linear-gradient(#2f201899, #2f2018bb), url("https://commons.wikimedia.org/wiki/Special:FilePath/Diwali_Diyas_Lamps.jpg?width=1600"); background-size: cover; background-position: center; }
-.hero img { display: block; width: min(260px, 70%); margin: 0 auto 24px; padding: 8px; background: #fff; border-radius: 20px; box-shadow: 0 8px 30px #0006; }
-.hero h1 { font-size: 2.8rem; text-shadow: 0 2px 8px #000a; }
-.hero p { margin: 14px 0 24px; font-size: 1.15rem; text-shadow: 0 2px 6px #000a; }
-.hero .btn { margin: 4px; }
 
 .btn { display: inline-block; border: 2px solid var(--main); border-radius: 8px; padding: 9px 18px; background: var(--main); color: #fff; text-align: center; text-decoration: none; cursor: pointer; }
 .btn.alt { background: #fff; color: var(--main); }
@@ -140,3 +134,12 @@ body:has(#p31:checked) .l31 { display: flex; counter-increment: items 1 total 79
   .wrap .boxes { grid-template-columns: repeat(2, 1fr); }
   #contact .boxes { grid-template-columns: 1fr; }
 }
+
+/* Logo and background */
+.logo img { height: 52px; width: 52px; }
+.hero { text-align: center; color: var(--dark); padding: 40px 20px 110px; border-bottom: 3px solid var(--gold); background: #fbf1df url("assets/background.jpg") center bottom / cover no-repeat; }
+.hero img { display: block; width: min(220px, 60%); height: auto; margin: 0 auto 20px; }
+.hero h1 { color: var(--main); font-size: 2.8rem; }
+.hero p { margin: 14px 0 24px; color: var(--green); font-size: 1.15rem; }
+.hero .btn { margin: 4px; }
+@media (max-width: 800px) { .hero h1 { font-size: 2rem; } }
