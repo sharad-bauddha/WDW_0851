@@ -1,250 +1,419 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shilpam Srijanand | Indian Handicrafts</title>
+  <title>Shilpam Srijan - Har Kriti, Ek Kahani</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="home">
+  <header>
+    <a class="logo" href="#home"><img src="https://claude.ai/api/34430112-9104-4509-b725-d0adafbe5325/files/29fee6b8-6df3-48e8-b44c-fdbe7e38f20b/preview" alt=""><span><b>Shilpam</b> <i>Srijan</i></span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#artisans">Artisans</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<header>
-  <a href="#" class="logo">
-    <img src="assets/shilpam-srijanand-logo.jpg" alt="Shilpam Srijanand">
-    <span>Shilpam Srijanand</span>
-  </a>
+  <img class="banner" src="https://claude.ai/api/34430112-9104-4509-b725-d0adafbe5325/files/29fee6b8-6df3-48e8-b44c-fdbe7e38f20b/preview" alt="Painted pots, diyas, folk art, Warli figures and a terracotta horse">
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#shop">Shop</a>
-    <a href="#about">Our Story</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <section class="hero">
+    <img src="assets/shilpam-srijanand-logo.jpg" alt="Shilpam Srijan logo: Har Kriti, Ek Kahani">
+    <h1>Every Craft Has A Story To Tell</h1>
+    <p>Handmade paintings, textiles, bags, footwear and decor.</p>
+    <a class="btn" href="#shop">Explore Collection</a>
+    <a class="btn alt" href="#artisans">For Artisans</a>
+  </section>
 
-  <button class="cart-button" onclick="toggleCart()">
-    🛒 Cart <span id="cart-count">0</span>
-  </button>
-</header>
+  <section class="wrap">
+    <div class="boxes">
+      <div class="box"><span><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPQGL3_JH7OhDG85qYFD3i5AsJj_I5xOmBjMqN1UH97A&s=10" alt="Handmade"></span><h3>Handmade</h3><p>Crafted by hand, piece by piece.</p></div>
+      <div class="box"><span><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo_PE6b52uonuBrATE4I_xI5bLM2gE-UNNnKnK1zcJhg&s=10" alt="Indian Traditions"></span><h3>Indian Traditions</h3><p>Art and craft styles from many regions.</p></div>
+      <div class="box"><span><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJStCyu2ZBrQ-tge0ZWFXIrfAQ47PUJn_Xi9VfHXM3xg&s=10" alt="Easy Ordering"></span><h3>Easy Ordering</h3><p>Message us on WhatsApp to order.</p></div>
+      <div class="box"><span><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5gHMuZrFFVZcoQ6UsZ2LYpso9NYDygpkL7K7F2rFIdw&s=10" alt="Natural Materials"></span><h3>Natural Materials</h3><p>Jute, bamboo, clay and more.</p></div>
+    </div>
+  </section>
 
-<section class="hero" id="home">
-  <div class="hero-content">
-    <span class="tagline">THE BEAUTY OF INDIAN HANDCRAFTS</span>
-    <h1>Every Craft Has<br>A Story To Tell.</h1>
-    <p>Discover India's beautiful handmade traditions,
-       created with love, culture and creativity.</p>
-    <a href="#shop" class="primary-btn">Explore Collection →</a>
-  </div>
-</section>
+  <section class="wrap">
+    <h2>Shop by Category</h2>
+    <div class="boxes cats">
+      <label class="box" for="paintings"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Colorful_Madhubani_painting.jpg?width=400" alt="">Paintings</label>
+      <label class="box" for="bags"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jute_Bag.JPG?width=400" alt="">Bags</label>
+      <label class="box" for="textiles"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Banarasi_Silk_Saree.jpg?width=400" alt="">Sarees & Shawls</label>
+      <label class="box" for="jewellery"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bangles_in_Jodhpur.jpg?width=400" alt="">Jewellery</label>
+      <label class="box" for="footwear"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kolhapur_chappal.jpg?width=400" alt="">Footwear</label>
+      <label class="box" for="decor"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Terracotta_flower_vase.jpg?width=400" alt="">Home Decor</label>
+      <label class="box" for="pottery"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Small_earthen_pot.jpg?width=400" alt="">Pottery & Ghada</label>
+      <label class="box" for="toys"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kathputli.jpg?width=400" alt="">Puppets & Masks</label>
+    </div>
+  </section>
 
-<section class="intro">
-  <span>CRAFTED WITH LOVE</span>
-  <h2>Har Kriti, Ek Kahani</h2>
-  <p>Celebrating the hands, hearts and heritage
-     behind every Indian handmade creation.</p>
-</section>
-
-<section class="shop" id="shop">
-  <div class="section-heading">
-    <span>OUR COLLECTION</span>
+  <main class="wrap" id="shop">
     <h2>Explore Handmade Treasures</h2>
-    <p>Find something unique, meaningful and beautiful.</p>
-  </div>
-
-  <div class="filters">
-    <button class="filter active" data-category="all">All</button>
-    <button class="filter" data-category="bags">Bags</button>
-    <button class="filter" data-category="jewellery">Jewellery</button>
-    <button class="filter" data-category="footwear">Footwear</button>
-    <button class="filter" data-category="decor">Home Decor</button>
-  </div>
-
-  <div class="product-grid" id="product-grid">
-
-    <article class="product" data-category="bags">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jute_Bag.JPG?width=600" alt="Handmade jute bag">
-      <div class="product-info">
-        <small>HANDMADE BAGS</small>
+    <div class="filters">
+      <input type="radio" name="cat" id="all" checked><label for="all">All</label>
+      <input type="radio" name="cat" id="paintings"><label for="paintings">Paintings</label>
+      <input type="radio" name="cat" id="bags"><label for="bags">Bags</label>
+      <input type="radio" name="cat" id="textiles"><label for="textiles">Sarees & Shawls</label>
+      <input type="radio" name="cat" id="jewellery"><label for="jewellery">Jewellery</label>
+      <input type="radio" name="cat" id="footwear"><label for="footwear">Footwear</label>
+      <input type="radio" name="cat" id="decor"><label for="decor">Home Decor</label>
+      <input type="radio" name="cat" id="pottery"><label for="pottery">Pottery & Ghada</label>
+      <input type="radio" name="cat" id="toys"><label for="toys">Puppets & Masks</label>
+    </div>
+    <div class="grid">
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Colorful_Madhubani_painting.jpg?width=600" alt="Madhubani Painting" loading="lazy">
+        <small>Mithila, Bihar</small>
+        <h3>Madhubani Painting</h3>
+        <p class="price">₹1,499</p>
+        <input type="checkbox" id="p1" class="add">
+        <label for="p1" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Madhubani%20Painting%20%28Rs%201499%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Madhubani_art.jpg?width=600" alt="Mithila Folk Art" loading="lazy">
+        <small>Madhubani style</small>
+        <h3>Mithila Folk Art</h3>
+        <p class="price">₹1,299</p>
+        <input type="checkbox" id="p2" class="add">
+        <label for="p2" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Mithila%20Folk%20Art%20%28Rs%201299%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Madhubani.jpg?width=600" alt="Madhubani Art Panels" loading="lazy">
+        <small>Madhubani style</small>
+        <h3>Madhubani Art Panels</h3>
+        <p class="price">₹999</p>
+        <input type="checkbox" id="p3" class="add">
+        <label for="p3" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Madhubani%20Art%20Panels%20%28Rs%20999%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Raghurajpur_Pattachitra%2CODISHA.JPG?width=600" alt="Pattachitra Painting" loading="lazy">
+        <small>Raghurajpur, Odisha</small>
+        <h3>Pattachitra Painting</h3>
+        <p class="price">₹1,899</p>
+        <input type="checkbox" id="p4" class="add">
+        <label for="p4" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Pattachitra%20Painting%20%28Rs%201899%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tree-of-life-pattachitra-painting.jpg?width=600" alt="Tree of Life Pattachitra" loading="lazy">
+        <small>Odisha</small>
+        <h3>Tree of Life Pattachitra</h3>
+        <p class="price">₹2,199</p>
+        <input type="checkbox" id="p5" class="add">
+        <label for="p5" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Tree%20of%20Life%20Pattachitra%20%28Rs%202199%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Patta_Chitra_01.jpg?width=600" alt="Pattachitra Scroll" loading="lazy">
+        <small>Scroll painting</small>
+        <h3>Pattachitra Scroll</h3>
+        <p class="price">₹1,699</p>
+        <input type="checkbox" id="p6" class="add">
+        <label for="p6" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Pattachitra%20Scroll%20%28Rs%201699%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Warli_painting.jpg?width=600" alt="Warli Painting" loading="lazy">
+        <small>Maharashtra</small>
+        <h3>Warli Painting</h3>
+        <p class="price">₹899</p>
+        <input type="checkbox" id="p7" class="add">
+        <label for="p7" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Warli%20Painting%20%28Rs%20899%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gond_Painting_of_MP1.JPG?width=600" alt="Gond Painting" loading="lazy">
+        <small>Madhya Pradesh</small>
+        <h3>Gond Painting</h3>
+        <p class="price">₹1,199</p>
+        <input type="checkbox" id="p8" class="add">
+        <label for="p8" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Gond%20Painting%20%28Rs%201199%29">Order on WhatsApp</a>
+      </article>
+      <article class="card bags">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jute_Bag.JPG?width=600" alt="Traditional Jute Bag" loading="lazy">
+        <small>Handmade bags</small>
         <h3>Traditional Jute Bag</h3>
-        <p>₹599</p>
-        <button onclick="addToCart(1)">Add to Cart</button>
-      </div>
-    </article>
-
-<!-- BANARASI SAREE -->
-<article class="product" data-category="sarees">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Banarasi_Silk_Saree.jpg?width=600" alt="Banarasi silk saree">
-  <div class="product-info">
-    <small>TRADITIONAL SAREES</small>
-    <h3>Banarasi Silk Saree</h3>
-    <p>₹2,499</p>
-    <button>Add to Cart</button>
-  </div>
-</article>
-
-<!-- KASHMIRI PASHMINA -->
-<article class="product" data-category="woollens">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Handwoven-kashmir-pashmina.jpg?width=600" alt="Handwoven Kashmiri Pashmina">
-  <div class="product-info">
-    <small>KASHMIRI WOOLLENS</small>
-    <h3>Handwoven Pashmina Shawl</h3>
-    <p>₹3,499</p>
-    <button>Add to Cart</button>
-  </div>
-</article>
-
-<!-- EMBROIDERED WOOLLEN SHAWL -->
-<article class="product" data-category="woollens">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Embroidered-pashmina-shawl.jpg?width=600" alt="Embroidered Pashmina Shawl">
-  <div class="product-info">
-    <small>HAND EMBROIDERY</small>
-    <h3>Embroidered Pashmina Shawl</h3>
-    <p>₹2,799</p>
-    <button>Add to Cart</button>
-  </div>
-</article>
-
-<!-- KASHMIRI WOOLLEN SHAWL -->
-<article class="product" data-category="woollens">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Embroidery_on_a_wollen_shawl_from_Kashmir_01.jpg?width=600" alt="Kashmiri embroidered woollen shawl">
-  <div class="product-info">
-    <small>WINTER COLLECTION</small>
-    <h3>Kashmiri Woollen Shawl</h3>
-    <p>₹1,899</p>
-    <button>Add to Cart</button>
-  </div>
-</article>
-
-<!-- HANDMADE DUPATTA -->
-<article class="product" data-category="clothing">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cotton_Embroidered_Dupatta.jpg?width=600" alt="Cotton embroidered dupatta">
-  <div class="product-info">
-    <small>HANDMADE TEXTILES</small>
-    <h3>Embroidered Cotton Dupatta</h3>
-    <p>₹899</p>
-    <button>Add to Cart</button>
-  </div>
-</article>
-
-<!-- HANDLOOM SAREE -->
-<article class="product" data-category="sarees">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Handmade_sarees_making.jpg?width=600" alt="Handmade saree weaving">
-  <div class="product-info">
-    <small>HANDLOOM COLLECTION</small>
-    <h3>Traditional Handloom Saree</h3>
-    <p>₹1,999</p>
-    <button>Add to Cart</button>
-  </div>
-</article>
-
-    <article class="product" data-category="jewellery">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bangles_in_Jodhpur.jpg?width=600" alt="Indian glass bangles">
-      <div class="product-info">
-        <small>TRADITIONAL JEWELLERY</small>
-        <h3>Rajasthani Glass Bangles</h3>
-        <p>₹249</p>
-        <button onclick="addToCart(2)">Add to Cart</button>
-      </div>
-    </article>
-
-    <article class="product" data-category="footwear">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kolhapur_chappal.jpg?width=600" alt="Kolhapuri footwear">
-      <div class="product-info">
-        <small>INDIAN FOOTWEAR</small>
-        <h3>Kolhapuri Chappal</h3>
-        <p>₹899</p>
-        <button onclick="addToCart(3)">Add to Cart</button>
-      </div>
-    </article>
-
-    <article class="product" data-category="decor">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Terracotta_flower_vase.jpg?width=600" alt="Terracotta flower vase">
-      <div class="product-info">
-        <small>HOME DECOR</small>
-        <h3>Terracotta Vase</h3>
-        <p>₹549</p>
-        <button onclick="addToCart(4)">Add to Cart</button>
-      </div>
-    </article>
-
-    <article class="product" data-category="bags">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jutebeutel.jpg?width=600" alt="Handmade jute shopper">
-      <div class="product-info">
-        <small>HANDMADE BAGS</small>
+        <p class="price">₹599</p>
+        <input type="checkbox" id="p9" class="add">
+        <label for="p9" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Traditional%20Jute%20Bag%20%28Rs%20599%29">Order on WhatsApp</a>
+      </article>
+      <article class="card bags">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jutebeutel.jpg?width=600" alt="Eco Jute Shopper" loading="lazy">
+        <small>Handmade bags</small>
         <h3>Eco Jute Shopper</h3>
-        <p>₹449</p>
-        <button onclick="addToCart(5)">Add to Cart</button>
-      </div>
-    </article>
-
-    <article class="product" data-category="footwear">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Punjabi_jutti_at_Dilli_Haat.jpg?width=600" alt="Punjabi handmade jutti">
-      <div class="product-info">
-        <small>INDIAN FOOTWEAR</small>
+        <p class="price">₹449</p>
+        <input type="checkbox" id="p10" class="add">
+        <label for="p10" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Eco%20Jute%20Shopper%20%28Rs%20449%29">Order on WhatsApp</a>
+      </article>
+      <article class="card textiles">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Banarasi_Silk_Saree.jpg?width=600" alt="Banarasi Silk Saree" loading="lazy">
+        <small>Traditional sarees</small>
+        <h3>Banarasi Silk Saree</h3>
+        <p class="price">₹2,499</p>
+        <input type="checkbox" id="p11" class="add">
+        <label for="p11" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Banarasi%20Silk%20Saree%20%28Rs%202499%29">Order on WhatsApp</a>
+      </article>
+      <article class="card textiles">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Handmade_sarees_making.jpg?width=600" alt="Traditional Handloom Saree" loading="lazy">
+        <small>Handloom collection</small>
+        <h3>Traditional Handloom Saree</h3>
+        <p class="price">₹1,999</p>
+        <input type="checkbox" id="p12" class="add">
+        <label for="p12" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Traditional%20Handloom%20Saree%20%28Rs%201999%29">Order on WhatsApp</a>
+      </article>
+      <article class="card textiles">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Handwoven-kashmir-pashmina.jpg?width=600" alt="Handwoven Pashmina Shawl" loading="lazy">
+        <small>Kashmiri woollens</small>
+        <h3>Handwoven Pashmina Shawl</h3>
+        <p class="price">₹3,499</p>
+        <input type="checkbox" id="p13" class="add">
+        <label for="p13" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Handwoven%20Pashmina%20Shawl%20%28Rs%203499%29">Order on WhatsApp</a>
+      </article>
+      <article class="card textiles">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Embroidered-pashmina-shawl.jpg?width=600" alt="Embroidered Pashmina Shawl" loading="lazy">
+        <small>Hand embroidery</small>
+        <h3>Embroidered Pashmina Shawl</h3>
+        <p class="price">₹2,799</p>
+        <input type="checkbox" id="p14" class="add">
+        <label for="p14" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Embroidered%20Pashmina%20Shawl%20%28Rs%202799%29">Order on WhatsApp</a>
+      </article>
+      <article class="card textiles">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Embroidery_on_a_wollen_shawl_from_Kashmir_01.jpg?width=600" alt="Kashmiri Woollen Shawl" loading="lazy">
+        <small>Winter collection</small>
+        <h3>Kashmiri Woollen Shawl</h3>
+        <p class="price">₹1,899</p>
+        <input type="checkbox" id="p15" class="add">
+        <label for="p15" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Kashmiri%20Woollen%20Shawl%20%28Rs%201899%29">Order on WhatsApp</a>
+      </article>
+      <article class="card textiles">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cotton_Embroidered_Dupatta.jpg?width=600" alt="Embroidered Cotton Dupatta" loading="lazy">
+        <small>Handmade textiles</small>
+        <h3>Embroidered Cotton Dupatta</h3>
+        <p class="price">₹899</p>
+        <input type="checkbox" id="p16" class="add">
+        <label for="p16" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Embroidered%20Cotton%20Dupatta%20%28Rs%20899%29">Order on WhatsApp</a>
+      </article>
+      <article class="card jewellery">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bangles_in_Jodhpur.jpg?width=600" alt="Rajasthani Glass Bangles" loading="lazy">
+        <small>Traditional jewellery</small>
+        <h3>Rajasthani Glass Bangles</h3>
+        <p class="price">₹249</p>
+        <input type="checkbox" id="p17" class="add">
+        <label for="p17" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Rajasthani%20Glass%20Bangles%20%28Rs%20249%29">Order on WhatsApp</a>
+      </article>
+      <article class="card footwear">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kolhapur_chappal.jpg?width=600" alt="Kolhapuri Chappal" loading="lazy">
+        <small>Indian footwear</small>
+        <h3>Kolhapuri Chappal</h3>
+        <p class="price">₹899</p>
+        <input type="checkbox" id="p18" class="add">
+        <label for="p18" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Kolhapuri%20Chappal%20%28Rs%20899%29">Order on WhatsApp</a>
+      </article>
+      <article class="card footwear">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Punjabi_jutti_at_Dilli_Haat.jpg?width=600" alt="Punjabi Jutti" loading="lazy">
+        <small>Indian footwear</small>
         <h3>Punjabi Jutti</h3>
-        <p>₹749</p>
-        <button onclick="addToCart(6)">Add to Cart</button>
-      </div>
-    </article>
-
-    <article class="product" data-category="decor">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bamboo_kotta.jpg?width=600" alt="Bamboo basket">
-      <div class="product-info">
-        <small>HOME DECOR</small>
+        <p class="price">₹749</p>
+        <input type="checkbox" id="p19" class="add">
+        <label for="p19" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Punjabi%20Jutti%20%28Rs%20749%29">Order on WhatsApp</a>
+      </article>
+      <article class="card decor">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Terracotta_flower_vase.jpg?width=600" alt="Terracotta Vase" loading="lazy">
+        <small>Home decor</small>
+        <h3>Terracotta Vase</h3>
+        <p class="price">₹549</p>
+        <input type="checkbox" id="p20" class="add">
+        <label for="p20" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Terracotta%20Vase%20%28Rs%20549%29">Order on WhatsApp</a>
+      </article>
+      <article class="card decor">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bamboo_kotta.jpg?width=600" alt="Handwoven Bamboo Basket" loading="lazy">
+        <small>Home decor</small>
         <h3>Handwoven Bamboo Basket</h3>
-        <p>₹399</p>
-        <button onclick="addToCart(7)">Add to Cart</button>
-      </div>
-    </article>
-
-    <article class="product" data-category="decor">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Diya_Lamp.jpg?width=600" alt="Traditional clay diya">
-      <div class="product-info">
-        <small>HOME DECOR</small>
+        <p class="price">₹399</p>
+        <input type="checkbox" id="p21" class="add">
+        <label for="p21" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Handwoven%20Bamboo%20Basket%20%28Rs%20399%29">Order on WhatsApp</a>
+      </article>
+      <article class="card decor">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Diya_Lamp.jpg?width=600" alt="Traditional Clay Diya" loading="lazy">
+        <small>Home decor</small>
         <h3>Traditional Clay Diya</h3>
-        <p>₹199</p>
-        <button onclick="addToCart(8)">Add to Cart</button>
-      </div>
-    </article>
+        <p class="price">₹199</p>
+        <input type="checkbox" id="p22" class="add">
+        <label for="p22" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Traditional%20Clay%20Diya%20%28Rs%20199%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pabuji_ki_phad.jpg?width=600" alt="Phad Painting" loading="lazy">
+        <small>Rajasthan</small>
+        <h3>Phad Painting</h3>
+        <p class="price">₹1,999</p>
+        <input type="checkbox" id="p23" class="add">
+        <label for="p23" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Phad%20Painting%20%28Rs%201999%29">Order on WhatsApp</a>
+      </article>
+      <article class="card paintings">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pithora_wall_painting.JPG?width=600" alt="Pithora Painting" loading="lazy">
+        <small>Tribal art</small>
+        <h3>Pithora Painting</h3>
+        <p class="price">₹1,599</p>
+        <input type="checkbox" id="p24" class="add">
+        <label for="p24" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Pithora%20Painting%20%28Rs%201599%29">Order on WhatsApp</a>
+      </article>
+      <article class="card textiles">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nakshi_kantha1.JPG?width=600" alt="Nakshi Kantha Embroidery" loading="lazy">
+        <small>Bengal stitch art</small>
+        <h3>Nakshi Kantha Embroidery</h3>
+        <p class="price">₹1,499</p>
+        <input type="checkbox" id="p25" class="add">
+        <label for="p25" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Nakshi%20Kantha%20Embroidery%20%28Rs%201499%29">Order on WhatsApp</a>
+      </article>
+      <article class="card pottery">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Small_earthen_pot.jpg?width=600" alt="Hand Painted Pot" loading="lazy">
+        <small>Decorated pottery</small>
+        <h3>Hand Painted Pot</h3>
+        <p class="price">₹349</p>
+        <input type="checkbox" id="p26" class="add">
+        <label for="p26" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Hand%20Painted%20Pot%20%28Rs%20349%29">Order on WhatsApp</a>
+      </article>
+      <article class="card pottery">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Eco_friendly_%22Clay_pots%22.jpg?width=600" alt="Clay Ghada" loading="lazy">
+        <small>Clay water pot</small>
+        <h3>Clay Ghada</h3>
+        <p class="price">₹299</p>
+        <input type="checkbox" id="p27" class="add">
+        <label for="p27" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Clay%20Ghada%20%28Rs%20299%29">Order on WhatsApp</a>
+      </article>
+      <article class="card pottery">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Pottery_painted_object.jpg?width=600" alt="Blue Pottery Piece" loading="lazy">
+        <small>Painted pottery</small>
+        <h3>Blue Pottery Piece</h3>
+        <p class="price">₹699</p>
+        <input type="checkbox" id="p28" class="add">
+        <label for="p28" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Blue%20Pottery%20Piece%20%28Rs%20699%29">Order on WhatsApp</a>
+      </article>
+      <article class="card decor">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bankura_Terracotta_Horses.jpg?width=600" alt="Bankura Terracotta Horse" loading="lazy">
+        <small>West Bengal</small>
+        <h3>Bankura Terracotta Horse</h3>
+        <p class="price">₹899</p>
+        <input type="checkbox" id="p29" class="add">
+        <label for="p29" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Bankura%20Terracotta%20Horse%20%28Rs%20899%29">Order on WhatsApp</a>
+      </article>
+      <article class="card toys">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kathputli.jpg?width=600" alt="Kathputli Puppet" loading="lazy">
+        <small>Rajasthan</small>
+        <h3>Kathputli Puppet</h3>
+        <p class="price">₹499</p>
+        <input type="checkbox" id="p30" class="add">
+        <label for="p30" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Kathputli%20Puppet%20%28Rs%20499%29">Order on WhatsApp</a>
+      </article>
+      <article class="card toys">
+        <img class="pic" src="https://commons.wikimedia.org/wiki/Special:FilePath/Chhau_Mask.jpg?width=600" alt="Chhau Mask" loading="lazy">
+        <small>Purulia, West Bengal</small>
+        <h3>Chhau Mask</h3>
+        <p class="price">₹799</p>
+        <input type="checkbox" id="p31" class="add">
+        <label for="p31" class="btn"></label>
+        <a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%3A%20Chhau%20Mask%20%28Rs%20799%29">Order on WhatsApp</a>
+      </article>
+    </div>
+  </main>
 
-  </div>
-</section>
+  <section class="band" id="artisans">
+    <h2>Are You an Artisan?</h2>
+    <p>Do you paint, weave, stitch or shape clay? Show your work on Shilpam Srijan.</p>
+    <a class="btn alt" href="https://wa.me/910000000000?text=Hello%2C%20I%20am%20an%20artisan%20and%20want%20to%20sell%20my%20work.">Connect With Us</a>
+  </section>
 
-<section class="story" id="about">
-  <div>
-    <span>OUR PHILOSOPHY</span>
-    <h2>Preserving Traditions.<br>Celebrating Creativity.</h2>
-    <p>
-      Shilpam Srijanand celebrates India's artistic heritage.
-      We believe every handmade product carries the dedication
-      of its maker and the culture of its region.
-    </p>
-    <a href="#shop" class="primary-btn">Discover Our Crafts</a>
-  </div>
-</section>
+  <section class="wrap" id="about">
+    <h2>Why Choose Shilpam Srijan?</h2>
+    <p class="text"> <b><i>At Shilpam Srijan, we believe true beauty carries the warmth of the hands that made it. When you choose us, you aren’t just buying a saree, a painting, or a piece of decor—you are bringing home a story of patience, heritage, and pure artistry. Every piece is crafted from the heart, connecting you directly to the rich soul of handmade tradition.</i></b>Preserving traditions and celebrating creativity. From Madhubani lines to Pattachitra scrolls, each creation carries a story:<h2><i> Har Kriti, Ek Kahani.</i></h2></p>
+  </section>
 
-<section class="newsletter" id="contact">
-  <h2>Stay Connected With Our Craft World</h2>
-  <p>Discover beautiful handmade creations and new collections.</p>
-  <a href="mailto:support@example.com">Contact Our Team</a>
-</section>
+  <section class="wrap" id="contact">
+    <h2>Let's Connect</h2>
+    <div class="boxes">
+      <div class="box"><span>✉️</span><h3>Email</h3><p><a href="mailto:support@example.com">support@example.com</a></p></div>
+      <div class="box"><span>💬</span><h3>WhatsApp</h3><p><a href="https://wa.me/910000000000?text=Hello">Chat with us</a></p></div>
+      <div class="box"><span>📍</span><h3>Location</h3><p>Your city, India</p></div>
+    </div>
+  </section>
 
-<footer>
-  <h2>🪷 Shilpam Srijanand</h2>
-  <p>Har Kriti, Ek Kahani</p>
-  <p>Celebrating the art of India.</p>
-  <p>© 2026 Shilpam Srijanand. All rights reserved.</p>
-</footer>
+  <footer>
+    <p>Shilpam Srijan · Har Kriti, Ek Kahani</p>
+    <p>© 2026 Shilpam Srijan. All rights reserved.</p>
+    <p class="credits">Photos from Wikimedia Commons (author and licence on each page): <a href="https://commons.wikimedia.org/wiki/File:Colorful_Madhubani_painting.jpg">Madhubani Painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Madhubani_art.jpg">Mithila Folk Art</a> · <a href="https://commons.wikimedia.org/wiki/File:Madhubani.jpg">Madhubani Art Panels</a> · <a href="https://commons.wikimedia.org/wiki/File:Raghurajpur_Pattachitra%2CODISHA.JPG">Pattachitra Painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Tree-of-life-pattachitra-painting.jpg">Tree of Life Pattachitra</a> · <a href="https://commons.wikimedia.org/wiki/File:Patta_Chitra_01.jpg">Pattachitra Scroll</a> · <a href="https://commons.wikimedia.org/wiki/File:Warli_painting.jpg">Warli Painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Gond_Painting_of_MP1.JPG">Gond Painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Jute_Bag.JPG">Traditional Jute Bag</a> · <a href="https://commons.wikimedia.org/wiki/File:Jutebeutel.jpg">Eco Jute Shopper</a> · <a href="https://commons.wikimedia.org/wiki/File:Banarasi_Silk_Saree.jpg">Banarasi Silk Saree</a> · <a href="https://commons.wikimedia.org/wiki/File:Handmade_sarees_making.jpg">Traditional Handloom Saree</a> · <a href="https://commons.wikimedia.org/wiki/File:Handwoven-kashmir-pashmina.jpg">Handwoven Pashmina Shawl</a> · <a href="https://commons.wikimedia.org/wiki/File:Embroidered-pashmina-shawl.jpg">Embroidered Pashmina Shawl</a> · <a href="https://commons.wikimedia.org/wiki/File:Embroidery_on_a_wollen_shawl_from_Kashmir_01.jpg">Kashmiri Woollen Shawl</a> · <a href="https://commons.wikimedia.org/wiki/File:Cotton_Embroidered_Dupatta.jpg">Embroidered Cotton Dupatta</a> · <a href="https://commons.wikimedia.org/wiki/File:Bangles_in_Jodhpur.jpg">Rajasthani Glass Bangles</a> · <a href="https://commons.wikimedia.org/wiki/File:Kolhapur_chappal.jpg">Kolhapuri Chappal</a> · <a href="https://commons.wikimedia.org/wiki/File:Punjabi_jutti_at_Dilli_Haat.jpg">Punjabi Jutti</a> · <a href="https://commons.wikimedia.org/wiki/File:Old_Terracotta_flower_vase.jpg">Terracotta Vase</a> · <a href="https://commons.wikimedia.org/wiki/File:Bamboo_kotta.jpg">Handwoven Bamboo Basket</a> · <a href="https://commons.wikimedia.org/wiki/File:Diya_Lamp.jpg">Traditional Clay Diya</a> · <a href="https://commons.wikimedia.org/wiki/File:Pabuji_ki_phad.jpg">Phad Painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Pithora_wall_painting.JPG">Pithora Painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Nakshi_kantha1.JPG">Nakshi Kantha Embroidery</a> · <a href="https://commons.wikimedia.org/wiki/File:Small_earthen_pot.jpg">Hand Painted Pot</a> · <a href="https://commons.wikimedia.org/wiki/File:Eco_friendly_%22Clay_pots%22.jpg">Clay Ghada</a> · <a href="https://commons.wikimedia.org/wiki/File:Blue_Pottery_painted_object.jpg">Blue Pottery Piece</a> · <a href="https://commons.wikimedia.org/wiki/File:Bankura_Terracotta_Horses.jpg">Bankura Terracotta Horse</a> · <a href="https://commons.wikimedia.org/wiki/File:Kathputli.jpg">Kathputli Puppet</a> · <a href="https://commons.wikimedia.org/wiki/File:Chhau_Mask.jpg">Chhau Mask</a> · <a href="https://commons.wikimedia.org/wiki/File:Diwali_Diyas_Lamps.jpg">Background</a></p>
+  </footer>
 
-<div class="cart-panel" id="cart-panel">
-  <button class="close" onclick="toggleCart()">✕</button>
-  <h2>Your Shopping Cart</h2>
-  <div id="cart-items"></div>
-  <h3 id="cart-total">Total: ₹0</h3>
-  <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
-</div>
-
-<script src="script.js"></script>
+  <!-- Cart: keep it after the products so the CSS counters work -->
+  <input type="checkbox" id="cart-toggle">
+  <aside class="cart">
+    <label for="cart-toggle" class="close">✕ Close</label>
+    <h2>Your Shopping Cart</h2>
+    <div class="line l1"><span>Madhubani Painting</span><span>₹1,499 <label for="p1" title="Remove">✕</label></span></div>
+    <div class="line l2"><span>Mithila Folk Art</span><span>₹1,299 <label for="p2" title="Remove">✕</label></span></div>
+    <div class="line l3"><span>Madhubani Art Panels</span><span>₹999 <label for="p3" title="Remove">✕</label></span></div>
+    <div class="line l4"><span>Pattachitra Painting</span><span>₹1,899 <label for="p4" title="Remove">✕</label></span></div>
+    <div class="line l5"><span>Tree of Life Pattachitra</span><span>₹2,199 <label for="p5" title="Remove">✕</label></span></div>
+    <div class="line l6"><span>Pattachitra Scroll</span><span>₹1,699 <label for="p6" title="Remove">✕</label></span></div>
+    <div class="line l7"><span>Warli Painting</span><span>₹899 <label for="p7" title="Remove">✕</label></span></div>
+    <div class="line l8"><span>Gond Painting</span><span>₹1,199 <label for="p8" title="Remove">✕</label></span></div>
+    <div class="line l9"><span>Traditional Jute Bag</span><span>₹599 <label for="p9" title="Remove">✕</label></span></div>
+    <div class="line l10"><span>Eco Jute Shopper</span><span>₹449 <label for="p10" title="Remove">✕</label></span></div>
+    <div class="line l11"><span>Banarasi Silk Saree</span><span>₹2,499 <label for="p11" title="Remove">✕</label></span></div>
+    <div class="line l12"><span>Traditional Handloom Saree</span><span>₹1,999 <label for="p12" title="Remove">✕</label></span></div>
+    <div class="line l13"><span>Handwoven Pashmina Shawl</span><span>₹3,499 <label for="p13" title="Remove">✕</label></span></div>
+    <div class="line l14"><span>Embroidered Pashmina Shawl</span><span>₹2,799 <label for="p14" title="Remove">✕</label></span></div>
+    <div class="line l15"><span>Kashmiri Woollen Shawl</span><span>₹1,899 <label for="p15" title="Remove">✕</label></span></div>
+    <div class="line l16"><span>Embroidered Cotton Dupatta</span><span>₹899 <label for="p16" title="Remove">✕</label></span></div>
+    <div class="line l17"><span>Rajasthani Glass Bangles</span><span>₹249 <label for="p17" title="Remove">✕</label></span></div>
+    <div class="line l18"><span>Kolhapuri Chappal</span><span>₹899 <label for="p18" title="Remove">✕</label></span></div>
+    <div class="line l19"><span>Punjabi Jutti</span><span>₹749 <label for="p19" title="Remove">✕</label></span></div>
+    <div class="line l20"><span>Terracotta Vase</span><span>₹549 <label for="p20" title="Remove">✕</label></span></div>
+    <div class="line l21"><span>Handwoven Bamboo Basket</span><span>₹399 <label for="p21" title="Remove">✕</label></span></div>
+    <div class="line l22"><span>Traditional Clay Diya</span><span>₹199 <label for="p22" title="Remove">✕</label></span></div>
+    <div class="line l23"><span>Phad Painting</span><span>₹1,999 <label for="p23" title="Remove">✕</label></span></div>
+    <div class="line l24"><span>Pithora Painting</span><span>₹1,599 <label for="p24" title="Remove">✕</label></span></div>
+    <div class="line l25"><span>Nakshi Kantha Embroidery</span><span>₹1,499 <label for="p25" title="Remove">✕</label></span></div>
+    <div class="line l26"><span>Hand Painted Pot</span><span>₹349 <label for="p26" title="Remove">✕</label></span></div>
+    <div class="line l27"><span>Clay Ghada</span><span>₹299 <label for="p27" title="Remove">✕</label></span></div>
+    <div class="line l28"><span>Blue Pottery Piece</span><span>₹699 <label for="p28" title="Remove">✕</label></span></div>
+    <div class="line l29"><span>Bankura Terracotta Horse</span><span>₹899 <label for="p29" title="Remove">✕</label></span></div>
+    <div class="line l30"><span>Kathputli Puppet</span><span>₹499 <label for="p30" title="Remove">✕</label></span></div>
+    <div class="line l31"><span>Chhau Mask</span><span>₹799 <label for="p31" title="Remove">✕</label></span></div>
+    <p class="empty">Your cart is empty.</p>
+    <p class="total">Total: </p>
+    <a class="btn" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20order%20the%20items%20in%20my%20cart.">Checkout on WhatsApp</a>
+    <p class="note">Please type your item names in the chat.</p>
+  </aside>
+  <label for="cart-toggle" class="cart-btn">🛒 Cart</label>
 </body>
 </html>
-
